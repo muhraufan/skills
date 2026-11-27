@@ -17,6 +17,7 @@ Just one:
 ```bash
 npx skills@latest add muhraufan/skills --skill design-vocabulary
 npx skills@latest add muhraufan/skills --skill tidy-ui
+npx skills@latest add muhraufan/skills --skill ask-raufan
 ```
 
 They work with Claude Code, Codex, Cursor and other agents that read `SKILL.md` files. No terminal? Copy the skill's `SKILL.md` into your AI tool's instructions.
@@ -46,6 +47,16 @@ Bring one screen up to a clean, honest minimum, even if you're not a designer.
 It checks 12 basics (spacing rhythm, alignment, hierarchy, sizing, fonts, contrast, AI-default colours, radius, depth, consistency, light and dark mode), fixes what fails with the smallest change, and reports every change with its design word. It spots the default AI looks and swaps them, and recommends a good free font when the screen needs one. Works on iOS, Android and the web. Add `audit` to only list problems, or `keep my colours` to keep your palette.
 
 Use it with design-vocabulary: that one names what's wrong, tidy-ui fixes it.
+
+### ask-raufan
+
+Answers "what should I do?" the way I would: my call, why, a real case from my apps, and one next step.
+
+```
+/ask-raufan testers find my favourite detail confusing. Cut it?
+```
+
+For when you're stuck on a decision about your app or how you build it: push through or move on, keep it or cut it. It knows my course and my own answers to people's questions. When I haven't answered something, it predicts my likely call and labels it as a prediction. It runs only when you type it, and you don't need the course to use it.
 
 ## Credits
 
